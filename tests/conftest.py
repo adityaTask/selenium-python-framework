@@ -15,7 +15,7 @@ def oneTimeSetUp(request,browser,osType):
     wdf = WebDriverFactory(browser)
     driver = wdf.getWebDriverInstance()
     lp = LoginPage(driver)
-    lp.login("task.aditya.95@gmail.com","killedarrox")
+    lp.login("task.aditya.95@gmail.com","****")
 
     if request.cls is not None:
         request.cls.driver = driver
